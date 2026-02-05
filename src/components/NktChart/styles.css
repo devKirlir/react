@@ -1,0 +1,11 @@
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* Две колонки на десктопе */
+  gap: 24px; /* Расстояние между графиками */
+}
+
+@media (max-width: 768px) {
+  .grid-container {
+    grid-template-columns: 1fr; /* Одна колонка на мобильных */
+  }
+}

@@ -1,0 +1,9 @@
+.bg-diagonal-stripe {
+    background-image: repeating-linear-gradient(
+      -45deg,
+      transparent,
+      transparent 10px,
+      #76828C 10px,
+      #76828C 20px
+    );
+  }

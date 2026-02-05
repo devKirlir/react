@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+.bg-pattern {
+  background-image: repeating-linear-gradient(
+    -45deg,
+    rgba(36, 46, 54, 0.24),
+    rgba(36, 46, 54, 0.24) 1.5px,
+    transparent 2px,
+    transparent 6px
+  );
+}
